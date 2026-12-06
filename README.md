@@ -3,11 +3,11 @@
 
 # Hi, I'm Arijit Barua 👋
 
-### BCA Student · Python · C · Web Development
+### BCA Student | Python | C | Web Development
 
 Kolkata, India
 
-*Learning, building, and getting better one project at a time.*
+*Learning with curiosity. Building with consistency.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-ArijitBarua08-181717?style=for-the-badge&logo=github)](https://github.com/ArijitBarua08)
 [![Email](https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:baruariju7@gmail.com)
@@ -20,41 +20,41 @@ Kolkata, India
 
 I'm a **Bachelor of Computer Applications (BCA)** student at **EIILM Kolkata**, currently in my **5th semester**.
 
-I enjoy exploring programming and web technologies, strengthening my fundamentals, and turning what I learn into practical projects.
+I'm interested in programming and web technologies, and I’m focused on strengthening my fundamentals through consistent practice and hands-on learning.
 
 - 🎓 **Education:** BCA, EIILM Kolkata — 5th semester
 - 💻 **Skills:** Python, C, and Web Development
-- 📍 **Based in:** Kolkata, India
-- 🌱 **Focus:** Improving my coding fundamentals and building practical projects
-- 🤝 **Interested in:** Learning, collaboration, and beginner-friendly projects
+- 📍 **Location:** Kolkata, India
+- 🌱 **Currently focused on:** Improving my programming fundamentals and building practical projects
+- 🤝 **Open to:** Learning opportunities and beginner-friendly collaboration
 
-## Tech & Skills
+## Technical Skills
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![Web Development](https://img.shields.io/badge/Web%20Development- HTML%20%7C%20CSS%20%7C%20JavaScript-E34F26?style=flat-square&logo=html5&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![Web Development](https://img.shields.io/badge/Web_Development-222222?style=for-the-badge&logo=googlechrome&logoColor=white)
 
 </div>
 
-## What I'm Working Towards
+## Current Goals
 
-- Building a consistent coding practice.
-- Creating small, useful projects with Python and C.
-- Developing responsive websites and improving my web-development skills.
-- Documenting my learning through GitHub repositories.
+- Strengthen my Python and C programming skills.
+- Practice web development by building small projects.
+- Learn to write clean, readable, and maintainable code.
+- Share my learning journey and projects here on GitHub.
 
-## Connect With Me
+## Get in Touch
 
 <div align="center">
 
 📧 **Email:** [baruariju7@gmail.com](mailto:baruariju7@gmail.com)
 
-🐙 **GitHub:** [@ArijitBarua08](https://github.com/ArijitBarua08)
+🐙 **GitHub:** [github.com/ArijitBarua08](https://github.com/ArijitBarua08)
 
 ---
 
-*Thanks for visiting my profile. Feel free to explore my repositories!*
+*Thanks for stopping by. Feel free to explore my repositories!*
 
 </div>
