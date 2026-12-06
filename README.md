@@ -38,6 +38,17 @@ I'm interested in programming and web technologies, and I’m focused on strengt
 
 </div>
 
+## Coursework & Projects
+
+### 🧮 Smart Calculator
+**Python | Console Application | Academic Coursework**
+
+A menu-driven calculator featuring arithmetic operations, advanced calculations, number analysis, session history, and an `ANS` feature.
+
+[**View project documentation and source code →**](projects/Smart-Calculator/README.md)
+
+<sub>Coursework upload. The supplied source credits Saptarshi Mondal as the original author; attribution is retained in the project documentation and source code.</sub>
+
 ## Current Goals
 
 - Strengthen my Python and C programming skills.
